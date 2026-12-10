@@ -56,6 +56,12 @@ open-source libraries the SDKs use are downloaded as usual by Gradle and by Xcod
    [iOS quick start](https://github.com/euronovate/ENMobileOCR/wiki/iOS-Quick-Start), or open the sample app in the
    zip. Full integration guides: [Android](docs/android/GUIDE.md) · [iOS](docs/ios/GUIDE.md).
 
+### Build your first app with AI
+
+Using an AI coding assistant? Paste the `AI_PROMPT.md` of the zip into it, together with the path of the unzipped
+package, and it will create a basic Android or iOS app that reads an MRZ and runs a liveness check. See the wiki page
+[Build an App with AI](https://github.com/euronovate/ENMobileOCR/wiki/Build-an-App-with-AI).
+
 ## Video tutorials
 
 Short videos with captions, from the release zip to an MRZ read and a liveness check: [Android quick start](https://youtu.be/7L7xTZ22gxo) · [iOS quick start](https://youtu.be/czST60fg0MY). All videos are listed in the wiki page [Video Tutorials](https://github.com/euronovate/ENMobileOCR/wiki/Video-Tutorials).
