@@ -8,6 +8,7 @@
   Native Android and iOS SDKs to read identity documents, MRZ and barcodes, and to verify liveness and face match.<br>
   <a href="https://github.com/euronovate/ENMobileOCR/releases/latest"><b>Download the latest release</b></a> ·
   <a href="https://github.com/euronovate/ENMobileOCR/wiki">Documentation</a> ·
+  <a href="docs/README.md">Integration guides</a> ·
   <a href="https://github.com/euronovate/ENMobileOCR/wiki/Video-Tutorials">Video tutorials</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -47,18 +48,13 @@ open-source libraries the SDKs use are downloaded as usual by Gradle and by Xcod
 
 ## Get started
 
-1. Download `ENMobileOCR-<version>.zip` (or the Android-only / iOS-only zip) from the
+1. Download the zip for your platform (`ENMobileOCR-<version>-android.zip` or `ENMobileOCR-<version>-ios.zip`) from the
    [latest release](https://github.com/euronovate/ENMobileOCR/releases/latest) and check `SHA256SUMS.txt`.
 2. **Request a license and a service account** (see below).
 3. Run `tools/enmobile-doctor.sh`: it checks your tools, network, account and license.
 4. Follow the [Android quick start](https://github.com/euronovate/ENMobileOCR/wiki/Android-Quick-Start) or the
    [iOS quick start](https://github.com/euronovate/ENMobileOCR/wiki/iOS-Quick-Start), or open the sample app in the
-   zip.
-
-### Build your first app with AI
-
-Paste [AI_PROMPT.md](AI_PROMPT.md) into your AI coding assistant with the path of the unzipped package: it will create
-a basic Android or iOS app that reads an MRZ and runs a liveness check.
+   zip. Full integration guides: [Android](docs/android/GUIDE.md) · [iOS](docs/ios/GUIDE.md).
 
 ## Video tutorials
 
